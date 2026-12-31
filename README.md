@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/terminal-card.svg" width="100%" alt="Gedion Fetene terminal profile: Software Engineer, Full-Stack Developer, AI Enthusiast. Computer Science graduate of Hawassa University and ALX Software Engineering Program graduate. Works with Python, JavaScript, TypeScript, PHP, React, Next.js, Node.js, React Native, Tailwind CSS, MySQL, PostgreSQL and Supabase. Based in Ethiopia." />
+<img src="terminal-card.svg" width="100%" alt="Gedion Fetene terminal profile: Software Engineer, Full-Stack Developer, AI Enthusiast. Computer Science graduate of Hawassa University and ALX Software Engineering Program graduate. Works with Python, JavaScript, TypeScript, PHP, React, Next.js, Node.js, React Native, Tailwind CSS, MySQL, PostgreSQL and Supabase. Based in Ethiopia." />
 
 </div>
 
